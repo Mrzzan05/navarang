@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.NavaRang" parent="android:Theme.Material.Light.NoTitleBar">
+        <item name="android:statusBarColor">#EEF6FF</item>
+        <item name="android:navigationBarColor">#FFF5F5</item>
+    </style>
+</resources>
